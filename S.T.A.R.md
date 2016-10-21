@@ -1,6 +1,6 @@
 # Remove code frequency
 ## Situation: All repositories used similar quering logic to database.
-## Task: Use class abstraction which implement repeatable code in general.
+##  Task: ### Use class abstraction which implement repeatable code in general.
 ## Action: I decided to create SqlCommandWrapper, where repeatable methods are implemented and Parser which convert input                      data from database to some model.
 ## Results: Convenient and clear repositories using.  
 
