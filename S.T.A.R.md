@@ -6,10 +6,10 @@
 *  RESULTS: Convenient and clear repositories using.  
 
 ## Make user interface more convenient
- * SITUATION: At main form as result at some action should have been created many other forms.For better usebility, they should be created one over others.
-*  TASK: Solve tis problem without creating new obsessive forms.
-*  ACTION: I use such container as FlowLayoutPanel , which contain needed panels ,and swap them using methods                                    SetChildIndex(z-index).
-*  RESULTS: Compacted and functional powerful interface.
+  * SITUATION: At main form as result at some action should have been created many other forms.For better usebility, they should be created one over others.
+*   TASK: Solve tis problem without creating new obsessive forms.
+*   ACTION: I use such container as FlowLayoutPanel , which contain needed panels ,and swap them using methods                                    SetChildIndex(z-index).
+*   RESULTS: Compacted and functional powerful interface.
 
 ## Passing hashed passwords
 *  SITUATION: Application works with user account , so the problem of safe storing them at database arised.
